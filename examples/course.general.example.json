@@ -1,0 +1,37 @@
+{
+  "course_name": "经济学原理",
+  "short_brand": "经济学",
+  "sub_brand": "零基础互动学",
+  "school": "",
+  "description": "零基础离线互动学习应用：14 天学习清单、考纲地图、专注卡片精读、互动精讲、刷题与模拟卷按点录分、错题闪卡、弱点统计与速查打印。",
+  "storage_prefix": "econ-review",
+  "export_prefix": "经济学学习记录",
+  "output_html": "经济学原理_互动学习.html",
+  "math_mode": false,
+  "code_mode": false,
+  "study_days": 14,
+  "search_placeholder": "例如：弹性、机会成本、GDP、货币政策…",
+  "widgets": [],
+  "modules": [
+    { "id": "M1", "note_id": "01", "file": "01_供求与弹性.md", "title": "模块一 供求与弹性", "short": "供求与弹性", "label": "模块一自测" },
+    { "id": "M2", "note_id": "02", "file": "02_消费者与生产者行为.md", "title": "模块二 消费者与生产者行为", "short": "消费者与生产者", "label": "模块二自测" },
+    { "id": "M3", "note_id": "03", "file": "03_宏观指标与政策.md", "title": "模块三 宏观指标与政策", "short": "宏观指标与政策", "label": "模块三自测" }
+  ],
+  "topics": [
+    { "id": "T1", "note_id": "06a", "file": "06_专题攻坚_案例分析与计算.md", "title": "专题攻坚 案例分析与计算", "short": "案例分析与计算", "label": "专题·案例分析与计算" }
+  ],
+  "mocks": [
+    { "id": "MOCK1", "label": "全真模拟卷一", "total_score": 100 }
+  ],
+  "extra_notes": {
+    "map":   { "id": "00", "file": "00_考纲地图与学习清单.md", "title": "考纲地图与学习清单" },
+    "wrong": { "id": "05", "file": "05_错题本.md", "title": "错题本模板与说明" },
+    "cheat": { "id": "07", "file": "07_考前终极速查表.md", "title": "考前终极速查表" },
+    "mock":  { "id": "08", "file": "08_全真模拟卷.md", "title": "全真模拟卷" }
+  },
+  "glossary": [
+    ["机会成本", "为了做这件事而放弃的“次优选择”的最大价值。"],
+    ["边际收益", "每多生产或卖出 1 单位产品，多挣到的那一点钱。"],
+    ["GDP", "一个国家或地区在一定时期内生产的全部最终产品与服务的市场价值总和。"]
+  ]
+}

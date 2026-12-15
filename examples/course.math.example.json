@@ -1,0 +1,42 @@
+{
+  "course_name": "概率论与数理统计",
+  "short_brand": "概率统计",
+  "sub_brand": "零基础互动学",
+  "school": "",
+  "description": "零基础离线互动学习应用：学习清单、考纲地图、专注卡片精读、原生 MathML 公式、交互分布直觉实验室、互动精讲、刷题与模拟卷按点录分、错题闪卡、弱点统计与速查打印。",
+  "storage_prefix": "prob-stat-review",
+  "export_prefix": "概率统计学习记录",
+  "output_html": "概率论与数理统计_互动学习.html",
+  "math_mode": true,
+  "code_mode": false,
+  "study_days": 30,
+  "search_placeholder": "例如：全概率、极大似然、正态分布、无偏…",
+  "widgets": ["prob-dist-lab"],
+  "modules": [
+    { "id": "M1", "note_id": "01", "file": "01_随机事件与一维分布.md", "title": "模块一 随机事件与一维分布", "short": "随机事件与一维分布", "label": "模块一自测" },
+    { "id": "M2", "note_id": "02", "file": "02_多维随机变量及其分布.md", "title": "模块二 多维随机变量及其分布", "short": "多维随机变量及其分布", "label": "模块二自测" },
+    { "id": "M3", "note_id": "03", "file": "03_数字特征与极限定理.md", "title": "模块三 数字特征与极限定理", "short": "数字特征与极限定理", "label": "模块三自测" },
+    { "id": "M4", "note_id": "04", "file": "04_数理统计与推断.md", "title": "模块四 数理统计与推断", "short": "数理统计与推断", "label": "模块四自测" }
+  ],
+  "topics": [
+    { "id": "T1", "note_id": "06a", "file": "06_专题攻坚_概率与分布计算.md", "title": "专题攻坚 概率与分布计算", "short": "概率与分布计算", "label": "专题·概率与分布计算" },
+    { "id": "T2", "note_id": "06b", "file": "06_专题攻坚_数字特征与极限定理.md", "title": "专题攻坚 数字特征与极限定理", "short": "数字特征与极限定理", "label": "专题·数字特征与极限定理" },
+    { "id": "T3", "note_id": "06c", "file": "06_专题攻坚_数理统计综合.md", "title": "专题攻坚 数理统计综合", "short": "数理统计综合", "label": "专题·数理统计综合" }
+  ],
+  "mocks": [
+    { "id": "MOCK1", "label": "全真模拟卷一", "total_score": 100 },
+    { "id": "MOCK2", "label": "全真模拟卷二", "total_score": 100 }
+  ],
+  "extra_notes": {
+    "map":   { "id": "00", "file": "00_考纲地图与学习清单.md", "title": "考纲地图与学习清单" },
+    "wrong": { "id": "05", "file": "05_错题本.md", "title": "错题本模板与说明" },
+    "cheat": { "id": "07", "file": "07_考前终极速查表.md", "title": "考前终极速查表" },
+    "mock":  { "id": "08", "file": "08_全真模拟卷.md", "title": "全真模拟卷" }
+  },
+  "glossary": [
+    ["分布函数 F(x)", "F(x) = P(X ≤ x)，表示随机变量落在 x 左边（含 x）的累计概率，单调不减且从 0 涨到 1。"],
+    ["概率密度 f(x)", "连续型变量在某一点上的概率稠密程度，面积 ∫f(x)dx 才是概率。"],
+    ["独立性", "知道 B 发生不改变 A 发生的概率：P(AB)=P(A)P(B)。互斥与独立不是一回事。"],
+    ["无偏估计", "重复抽样无数次，估计量的平均值恰好等于真参数：E(θ̂) = θ。"]
+  ]
+}

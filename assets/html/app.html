@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN" data-font="md" data-cites="show">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('<!--APP_THEME_KEY-->');if(t==='light'||t==='dark'){document.querySelector('meta[name="color-scheme"]').content=t;document.documentElement.dataset.theme=t;}}catch(e){}</script>
+<meta name="description" content="<!--APP_DESC-->">
+<title><!--APP_TITLE--></title>
+<style>
+<!--APP_CSS-->
+</style>
+</head>
+<body>
+<a class="skip visually-hidden" href="#view-title" id="skip-link">跳到主要内容</a>
+<header class="site-bar" id="site-bar">
+  <div class="site-bar-inner">
+    <a class="brand" href="#v=today"><!--APP_BRAND--><span class="brand-sub"><!--APP_SUBBRAND--></span></a>
+    <nav class="nav" aria-label="学习视图"><ul id="nav-list"></ul></nav>
+    <div class="top-utils">
+      <a class="util-btn" href="#v=search" aria-label="搜索知识点与题目" title="搜索 (/)"><span aria-hidden="true">⌕</span><span class="util-lbl">搜索</span></a>
+      <button type="button" class="util-btn" id="term-trigger" popovertarget="term-pop" aria-label="零基础术语表"><span aria-hidden="true">?</span><span class="util-lbl">术语</span></button>
+      <button type="button" class="util-btn" id="pomo-trigger" popovertarget="pomodoro-pop" aria-label="番茄微专注计时器"><span aria-hidden="true">⏱</span><span id="pomo-badge" class="util-lbl">专注</span></button>
+      <button type="button" class="util-btn" id="prefs-trigger" popovertarget="prefs-pop" aria-label="显示与主题设置"><span aria-hidden="true">Aa</span><span class="util-lbl">设置</span></button>
+    </div>
+  </div>
+</header>
+<div id="term-pop" popover="auto" class="pop-card term-pop" aria-label="零基础术语解释"></div>
+<div id="pomodoro-pop" popover="auto" class="pop-card" aria-label="番茄微专注计时器"></div>
+<div id="prefs-pop" popover="auto" class="pop-card" aria-label="外观与阅读设置"></div>
+<div id="store-banner" class="banner" role="alert" hidden></div>
+<main id="main">
+  <div class="view-head">
+    <h1 id="view-title" tabindex="-1">今日学习</h1>
+    <div id="view-sub" class="view-sub"></div>
+  </div>
+  <div id="view"></div>
+</main>
+<footer class="site-foot">单文件离线学习版 · <!--APP_MATH_NOTE-->零外部依赖 · 生成于 <!--APP_WHEN--></footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<p id="live" class="visually-hidden" role="status" aria-live="polite"></p>
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <form method="dialog">
+    <h2 id="dlg-title">确认操作</h2>
+    <div id="dlg-body"></div>
+    <div class="dlg-actions">
+      <button type="submit" value="cancel" class="btn" autofocus>取消</button>
+      <button type="submit" value="ok" id="dlg-ok" class="btn btn-danger">确认清空</button>
+    </div>
+  </form>
+</dialog>
+<!--APP_CARDS-->
+<script type="application/json" id="app-data"><!--APP_DATA--></script>
+<script>
+<!--APP_JS-->
+</script>
+</body>
+</html>

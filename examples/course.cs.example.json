@@ -1,0 +1,40 @@
+{
+  "course_name": "操作系统原理",
+  "short_brand": "操作系统",
+  "sub_brand": "零基础互动学",
+  "school": "",
+  "description": "零基础离线互动学习应用：14 天学习清单、考纲地图、专注卡片精读、代码逐行拆解、互动精讲、刷题与模拟卷按点录分、错题闪卡、弱点统计与速查打印。",
+  "storage_prefix": "os-review",
+  "export_prefix": "操作系统学习记录",
+  "output_html": "操作系统原理_互动学习.html",
+  "math_mode": false,
+  "code_mode": true,
+  "study_days": 14,
+  "search_placeholder": "例如：死锁、页表、fork、信号量、文件系统…",
+  "widgets": [],
+  "modules": [
+    { "id": "M1", "note_id": "01", "file": "01_进程与线程.md", "title": "模块一 进程与线程", "short": "进程与线程", "label": "模块一自测" },
+    { "id": "M2", "note_id": "02", "file": "02_并发同步与死锁.md", "title": "模块二 并发同步与死锁", "short": "并发同步与死锁", "label": "模块二自测" },
+    { "id": "M3", "note_id": "03", "file": "03_内存管理.md", "title": "模块三 内存管理", "short": "内存管理", "label": "模块三自测" },
+    { "id": "M4", "note_id": "04", "file": "04_文件系统与IO.md", "title": "模块四 文件系统与 I/O", "short": "文件系统与 I/O", "label": "模块四自测" }
+  ],
+  "topics": [
+    { "id": "T1", "note_id": "06a", "file": "06_专题攻坚_PV同步与死锁.md", "title": "专题攻坚 PV 同步与死锁", "short": "PV 同步与死锁", "label": "专题·PV 同步与死锁" },
+    { "id": "T2", "note_id": "06b", "file": "06_专题攻坚_地址翻译与置换.md", "title": "专题攻坚 地址翻译与置换", "short": "地址翻译与置换", "label": "专题·地址翻译与置换" }
+  ],
+  "mocks": [
+    { "id": "MOCK1", "label": "全真模拟卷一", "total_score": 100 },
+    { "id": "MOCK2", "label": "全真模拟卷二", "total_score": 100 }
+  ],
+  "extra_notes": {
+    "map":   { "id": "00", "file": "00_考纲地图与学习清单.md", "title": "考纲地图与学习清单" },
+    "wrong": { "id": "05", "file": "05_错题本.md", "title": "错题本模板与说明" },
+    "cheat": { "id": "07", "file": "07_考前终极速查表.md", "title": "考前终极速查表" },
+    "mock":  { "id": "08", "file": "08_全真模拟卷.md", "title": "全真模拟卷" }
+  },
+  "glossary": [
+    ["进程 vs 线程", "进程是资源分配的基本单位（独立地址空间）；线程是 CPU 调度的基本单位（共享所属进程内存）。"],
+    ["页表", "一张记录“虚拟页号 → 物理页框号”及权限位的对照表，由 MMU 硬件加速翻译。"],
+    ["死锁", "多个执行流互相等对方手里的锁，谁也不放手，导致永远卡住。"]
+  ]
+}

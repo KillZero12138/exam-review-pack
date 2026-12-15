@@ -1,0 +1,10 @@
+{
+  "name": "exam-review-mathml",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline KaTeX-to-native-MathML batch renderer for exam-review-pack",
+  "license": "MIT",
+  "dependencies": {
+    "katex": "^0.19.1"
+  }
+}
